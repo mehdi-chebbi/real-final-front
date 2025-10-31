@@ -548,7 +548,7 @@ const fr: Translations = {
   'home.hero.cta': 'Voir les opportunités en cours',
   'home.section.badge': 'Opportunités de carrière',
   'home.section.title': 'Opportunités actuelles',
-  'home.section.subtitle': "Aidez-nous à construire un avenir résilient et durable pour les zones arides d'Afrique.",
+  'home.section.subtitle': "Aidez-nous à construire un avenir résilient et durable pour les zones d'Afrique.",
 
   'filters.title': 'Filtrer les opportunités',
   'filters.toggle.show': 'Afficher les filtres',

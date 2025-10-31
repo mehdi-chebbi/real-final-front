@@ -202,7 +202,7 @@ const HomePage = ({ offers }: { offers: Offer[] }) => {
                   value={filters.category}
                   onChange={handleFilterChange}
                 >
-                  <option value="">All Categories</option>
+                  <option value="">Tous les Categorie</option>
                   {uniqueCategories.map(category => (
                     <option key={category} value={category}>
                       {getOfferTypeInfo(category).name}
@@ -263,7 +263,7 @@ const HomePage = ({ offers }: { offers: Offer[] }) => {
               )}
               {filters.category && (
                 <span className="inline-flex items-center px-3 py-1 bg-purple-100 text-purple-800 rounded-full text-sm">
-                  Category: {getOfferTypeInfo(filters.category).name}
+                  Categorie: {getOfferTypeInfo(filters.category).name}
                   <button 
                     onClick={() => setFilters(prev => ({ ...prev, category: '' }))}
                     className="ml-2 text-purple-600 hover:text-purple-900"
@@ -310,17 +310,12 @@ const HomePage = ({ offers }: { offers: Offer[] }) => {
                 <svg className="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
                 </svg>
-                Clear All Filters
+                Effacer tous les filtres
               </button>
             )}
           </div>
           
-          <div className="mb-6 text-gray-600">
-            Showing <span className="font-semibold">{filteredOffers.length}</span> of <span className="font-semibold">{offers.length}</span> opportunities
-            {filters.status && (
-              <span> (Status: {statusOptions.find(opt => opt.value === filters.status)?.label})</span>
-            )}
-          </div>
+       
           
           {filteredOffers.length === 0 ? (
             <div className="text-center py-16 bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl border border-green-100">
@@ -329,13 +324,13 @@ const HomePage = ({ offers }: { offers: Offer[] }) => {
                   <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-2">No opportunities match your filters</h3>
-              <p className="text-gray-600 mb-6">Try adjusting your filter criteria or check back later for new opportunities</p>
+              <h3 className="text-2xl font-bold text-gray-900 mb-2">Aucune opportunité ne correspond à vos filtres </h3>
+              <p className="text-gray-600 mb-6">Essayez de modifier vos critères de filtrage ou revenez ultérieurement pour voir les nouvelles opportunités.</p>
               <button
                 onClick={clearFilters}
                 className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-green-600 to-green-700 text-white font-medium rounded-lg hover:from-green-700 hover:to-green-800 transition-colors"
               >
-                Clear Filters
+                Effacer les filtres
               </button>
             </div>
           ) : (
